@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block title %}Outfit Recommendations{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <h1>Describe your occasion</h1>
+  <p>Try: "outfit for a temple visit", "beach day look", "office meeting outfit"</p>
+  <form id="recommend-form" class="search-form">
+    <input id="prompt" type="text" placeholder="Type your outfit request..." required>
+    <button type="submit">Recommend</button>
+  </form>
+</section>
+
+<section id="results" class="results"></section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const form = document.getElementById("recommend-form");
+const resultsEl = document.getElementById("results");
+
+function createCard(item) {
+  const escaped = JSON.stringify(item).replace(/'/g, "&#39;");
+  return `
+    <article class="card">
+      <img src="${item.image_url}" alt="${item.name}">
+      <div>
+        <h3>${item.name}</h3>
+        <p>${item.description}</p>
+        <p><strong>${item.category}</strong> | $${Number(item.price).toFixed(2)}</p>
+        <p>Similarity: ${item.similarity_score}</p>
+        <button onclick='addToCart(${escaped})'>Add to cart</button>
+      </div>
+    </article>
+  `;
+}
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const prompt = document.getElementById("prompt").value.trim();
+  if (!prompt) return;
+
+  resultsEl.innerHTML = "<p>Loading recommendations...</p>";
+  const response = await fetch("/products/recommend", {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({prompt, top_k: 5})
+  });
+
+  if (!response.ok) {
+    resultsEl.innerHTML = "<p>Unable to fetch recommendations.</p>";
+    return;
+  }
+
+  const data = await response.json();
+  const cards = data.results.map(createCard).join("");
+  resultsEl.innerHTML = `
+    <p><strong>Model:</strong> ${data.model_version} | <strong>Latency:</strong> ${data.latency_ms} ms</p>
+    <div class="grid">${cards}</div>
+  `;
+});
+</script>
+{% endblock %}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Relaxed Denim Jacket",
+    "description": "Lightweight denim layer for everyday casual wear.",
+    "category": "Casual",
+    "price": 54.99,
+    "image_filename": "casual-denim-jacket.svg",
+    "availability": true
+  },
+  {
+    "id": 2,
+    "name": "Cotton Crew Tee",
+    "description": "Soft cotton tee for all-day comfort and pairing.",
+    "category": "Casual",
+    "price": 19.99,
+    "image_filename": "casual-crew-tee.svg",
+    "availability": true
+  },
+  {
+    "id": 3,
+    "name": "Tailored Navy Blazer",
+    "description": "Structured blazer suited for formal dinners and events.",
+    "category": "Formal",
+    "price": 129.99,
+    "image_filename": "formal-navy-blazer.svg",
+    "availability": true
+  },
+  {
+    "id": 4,
+    "name": "Slim Fit Dress Shirt",
+    "description": "Crisp shirt ideal for business formal attire.",
+    "category": "Formal",
+    "price": 44.99,
+    "image_filename": "formal-dress-shirt.svg",
+    "availability": true
+  },
+  {
+    "id": 5,
+    "name": "Classic Kurta Set",
+    "description": "Elegant kurta and pajama set for traditional visits.",
+    "category": "Temple/Traditional",
+    "price": 64.99,
+    "image_filename": "traditional-kurta-set.svg",
+    "availability": true
+  },
+  {
+    "id": 6,
+    "name": "Silk Dupatta Ensemble",
+    "description": "Graceful traditional ensemble with silk dupatta.",
+    "category": "Temple/Traditional",
+    "price": 72.5,
+    "image_filename": "traditional-silk-ensemble.svg",
+    "availability": true
+  },
+  {
+    "id": 7,
+    "name": "Sequin Party Top",
+    "description": "Sparkle-forward top for evening parties and clubs.",
+    "category": "Party",
+    "price": 49.0,
+    "image_filename": "party-sequin-top.svg",
+    "availability": true
+  },
+  {
+    "id": 8,
+    "name": "Black Party Trousers",
+    "description": "Smart black trousers for dance nights and gatherings.",
+    "category": "Party",
+    "price": 59.5,
+    "image_filename": "party-black-trousers.svg",
+    "availability": false
+  },
+  {
+    "id": 9,
+    "name": "Minimal Office Chinos",
+    "description": "Clean office-ready chinos with stretch comfort.",
+    "category": "Office",
+    "price": 46.25,
+    "image_filename": "office-chinos.svg",
+    "availability": true
+  },
+  {
+    "id": 10,
+    "name": "Pinstripe Work Shirt",
+    "description": "Professional pinstripe shirt for office meetings.",
+    "category": "Office",
+    "price": 39.99,
+    "image_filename": "office-pinstripe-shirt.svg",
+    "availability": true
+  },
+  {
+    "id": 11,
+    "name": "Linen Beach Shirt",
+    "description": "Breathable linen shirt perfect for seaside afternoons.",
+    "category": "Beach",
+    "price": 34.99,
+    "image_filename": "beach-linen-shirt.svg",
+    "availability": true
+  },
+  {
+    "id": 12,
+    "name": "Tropical Print Shorts",
+    "description": "Quick-dry shorts with relaxed tropical style.",
+    "category": "Beach",
+    "price": 29.99,
+    "image_filename": "beach-print-shorts.svg",
+    "availability": true
+  }
+]

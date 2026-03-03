@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Cart{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <h1>Your cart</h1>
+  <p>Cart items are stored in browser local storage.</p>
+</section>
+<section id="cart-items" class="results"></section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+renderCart();
+</script>
+{% endblock %}

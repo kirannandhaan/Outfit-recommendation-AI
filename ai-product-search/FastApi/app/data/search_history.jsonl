@@ -1,0 +1,2 @@
+{"timestamp": "2026-03-03T06:24:09Z", "query": "party", "normalized_query": "party", "model_version": "sentence-transformers/all-MiniLM-L6-v2", "latency_ms": 5.684, "similarity_scores": [0.4472, 0.0, 0.0, 0.0, 0.0]}
+{"timestamp": "2026-03-03T06:24:20Z", "query": "beach day", "normalized_query": "beach day", "model_version": "sentence-transformers/all-MiniLM-L6-v2", "latency_ms": 0.451, "similarity_scores": [0.3086, 0.1622, 0.1581, 0.1543, 0.0]}
